@@ -2,7 +2,7 @@
 
 Sistema de uma padaria com 2 principais funcionalidades:
 
-1 - comprar algum produto normal na pratileira ou balcão SETOR 1 (pão, margarina ou qualquer coisa q tenha em uma padaria, somar e passar no caixa).
+1 - Comprar algum produto normal na pratileira ou balcão SETOR 1 (pão, margarina ou qualquer coisa q tenha em uma padaria, somar e passar no caixa).
 
 2 - É a parte do lanche ou coisas da vitrine SETOR 2 LANCHONETE (O cliente passa o nome dele e faz o pedido de tudo q ele quer, tipo 2 coxinhas, ai esse cliente comprou o pão tambem).
 
